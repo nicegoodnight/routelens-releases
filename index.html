@@ -3,12 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>路镜</title>
+<title>安装路镜</title>
 </head>
 <body>
 <main>
-<h1>路镜</h1>
-<p>还没有可安装的版本。打包发布后，用 iPhone 重新打开本页即可安装。</p>
+<h1>安装路镜</h1>
+<p>用 iPhone 自带的 Safari 打开本页，然后点安装。这台设备的 UDID 需要已经写进本次 Ad Hoc 描述文件。</p>
+<p><a id="install" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fnicegoodnight.github.io%2Froutelens-releases%2Fmanifest.xml">安装</a></p>
 </main>
+<script>
+if (/iPhone|iPad|iPod/.test(navigator.userAgent)) {
+  window.location.href = document.getElementById("install").href;
+}
+</script>
 </body>
 </html>
