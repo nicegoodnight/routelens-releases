@@ -1,12 +1,12 @@
-<p align="center"><img src="assets/icon.png" width="96" height="96" alt="RouteLens icon"></p>
+<p align="center"><img src="assets/icon.png" width="96" height="96" alt="QINGDU icon"></p>
 
-# RouteLens for iOS
+# QINGDU for iOS
 
 An independent iPhone and iPad proxy client powered by sing-box Libbox and iOS Network Extension. Manage your own nodes, HTTPS subscriptions, routing rules and VPN connections.
 
 **[Install page](https://nicegoodnight.github.io/routelens-releases/)** · [Latest release](https://github.com/nicegoodnight/routelens-releases/releases/latest) · [中文说明](README.md) · [Android](https://github.com/nicegoodnight/routelens-android-releases)
 
-Version 1.0.1 is a development preview distributed through Apple Ad Hoc signing. **Only registered devices included in the provisioning profile can install it.** A public download does not make installation available to every iPhone. Requires iOS / iPadOS 16.0 or later and your own working proxy nodes or subscription.
+Version 2.0.0 is a development preview distributed through Apple Ad Hoc signing. **Only registered devices included in the provisioning profile can install it.** A public download does not make installation available to every iPhone. Requires iOS / iPadOS 16.0 or later and your own working proxy nodes or subscription.
 
 ## Features
 
@@ -16,11 +16,16 @@ Version 1.0.1 is a development preview distributed through Apple Ad Hoc signing.
 - Global UDP controls and per-node policy, protected local credentials and redacted configuration previews.
 - Import supported subscription dialogs from the integrated service page.
 
-## Update 1.0.1
+## Update 2.0.0
 
-Improves subscription address dialog recognition and allows import again after closing the dialog or explicitly returning to the service page. Automatic VPN node changes now synchronize with the foreground list, expand the selected group and scroll to the selected node at the top.
+- RouteLens is now **轻渡 / QINGDU**, with a new path logo, app icon, launch screen and brand animation.
+- Refreshed native UIKit screens, purple and gray light/dark themes, tab icons and connection status presentation.
+- New connection animation, session card, advancing timer and skippable three-step onboarding.
+- Improved service-page appearance, slow-loading feedback, retry and tutorial controls while preserving website sessions and subscription import.
+- Improved VoiceOver, Dynamic Type, compact-screen layout and dark-mode contrast.
+- Existing bundle identifiers, Keychain and App Group identity are retained for in-place updates. Avoid uninstalling first.
 
-35 relevant iOS simulator tests and 4 scanner tests passed. Real account import and device network transitions still need continued validation.
+Release verification: 195 simulator tests and 20 Ad Hoc release tests passed. Release archive, export, signing and hardening checks passed. No real purchase was performed.
 
 ## Install and update
 
@@ -38,4 +43,4 @@ Never post real subscription links, passwords, API keys, cookies, device identif
 
 ## License
 
-RouteLens uses GPL-3.0-or-later; see [LICENSE](LICENSE). sing-box, RxSwift, Yams and rule data retain their respective licenses. This repository distributes packages and documentation, not the full application source. Contact the maintainer through Issues for source and licensing matters.
+QINGDU uses GPL-3.0-or-later; see [LICENSE](LICENSE). sing-box, RxSwift, Yams and rule data retain their respective licenses. This repository distributes packages and documentation, not the full application source. Contact the maintainer through Issues for source and licensing matters.

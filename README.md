@@ -1,10 +1,10 @@
-<p align="center"><img src="assets/icon.png" width="96" height="96" alt="路镜 RouteLens 图标"></p>
+<p align="center"><img src="assets/icon.png" width="96" height="96" alt="轻渡 QINGDU 图标"></p>
 
-# 路镜 RouteLens for iOS
+# 轻渡 QINGDU for iOS
 
 **iPhone / iPad 代理客户端 · 节点与订阅管理 · 规则分流 · 基于 sing-box 内核**
 
-路镜 RouteLens 将节点导入、HTTPS 订阅、连接检测和系统 VPN 连接集中在一个 iOS 应用中，适合已有节点或订阅、希望在手机上统一管理连接的用户。
+轻渡 QINGDU 将节点导入、HTTPS 订阅、连接检测和系统 VPN 连接集中在一个 iOS 应用中，适合已有节点或订阅、希望在手机上统一管理连接的用户。
 
 [![最新版本](https://img.shields.io/github/v/release/nicegoodnight/routelens-releases?label=Release)](https://github.com/nicegoodnight/routelens-releases/releases/latest)
 [![iOS](https://img.shields.io/badge/iOS-16.0%2B-14786B?logo=apple)](#系统要求与安装限制)
@@ -12,7 +12,7 @@
 
 **[iPhone 安装页](https://nicegoodnight.github.io/routelens-releases/)** · [最新版本](https://github.com/nicegoodnight/routelens-releases/releases/latest) · [历史版本](https://github.com/nicegoodnight/routelens-releases/releases) · [问题反馈](https://github.com/nicegoodnight/routelens-releases/issues) · [English](README.en.md) · [Android 版本](https://github.com/nicegoodnight/routelens-android-releases)
 
-> 当前为 1.0.1 开发预览版，使用 Apple Ad Hoc 分发，仅支持已登记并包含在签名描述文件中的设备。公开下载地址不代表任意 iPhone 都能安装。路镜需要用户自行准备可用节点或订阅，不包含免费线路。本仓库用于安装包分发与使用说明，不是完整应用源码仓库。
+> 当前为 2.0.0 开发预览版，使用 Apple Ad Hoc 分发，仅支持已登记并包含在签名描述文件中的设备。公开下载地址不代表任意 iPhone 都能安装。轻渡需要用户自行准备可用节点或订阅，不包含免费线路。本仓库用于安装包分发与使用说明，不是完整应用源码仓库。
 
 ## 功能介绍
 
@@ -27,27 +27,33 @@
 | 服务使用引导 | 应用内操作视频；识别已适配服务商的可见订阅弹窗并导入，其他来源可手动导入 |
 | 订阅用量 | 展示服务商返回的订阅流量及有效期；可选 Webshare 账号用量查询 |
 
-## 本次更新 · 1.0.1
+## 本次更新 · 2.0.0
 
-- 修复“获得地址”“订阅地址”等弹窗和代码文本中的订阅地址漏识别。
-- 修复重新打开订阅弹窗、重新进入服务页后无法再次触发导入。
-- 修复 VPN 自动切换后前台节点选中状态不同步；切换后展开所在分组并滚动到顶部。
-- 相关验证：35 项 iOS 模拟器测试及 4 项网页扫描测试通过。真实账户导入与真机弱网切换仍需持续验证。
+- **全新品牌**：路镜 RouteLens 正式更名为「轻渡 / QINGDU」，更新 App 名称、路径 Logo、主屏幕图标、系统启动页及品牌过渡动画。
+- **界面焕新**：连接、节点、服务、设置四个页面统一紫灰配色，完善明暗主题、导航图标、卡片及状态文字。
+- **连接体验**：新增连接中路径动效、连接成功会话卡和持续计时，优化节点与路由选择、断开操作及状态反馈。
+- **首次使用引导**：新增可跳过的三步引导；购买教程提供独立播放和关闭入口。
+- **服务页体验**：统一受信任服务页面的明暗外观，优化慢加载提示、失败重试，并保留已有网页会话、购买入口和订阅导入流程。
+- **可访问性**：改进 VoiceOver 标签、动态字体与小屏适配，优化暗色文字对比度和节点状态展示。
+- **升级兼容**：保留原 Bundle ID、Keychain、App Group 和 VPN 配置身份，支持覆盖升级；请避免先卸载。
+
+
+本轮发布验证：195 项模拟器测试及 20 项 Ad Hoc 发布脚本测试通过；Release 归档、导出和签名加固校验通过。
 
 ## 下载与安装
 
 使用 iPhone 相机扫码，再在 Safari 打开安装页：
 
-<img src="assets/install-qr.png" width="200" height="200" alt="扫码打开路镜 iOS 固定安装页">
+<img src="assets/install-qr.png" width="200" height="200" alt="扫码打开轻渡 iOS 固定安装页">
 
 1. 确认设备已登记并包含在当前 Ad Hoc 签名范围内。不要在公开 Issue 中填写设备标识。
 2. 在 iPhone / iPad 的 Safari 中打开 [固定安装页](https://nicegoodnight.github.io/routelens-releases/)，点击安装，确认系统提示。
-3. 返回主屏幕等待安装完成，打开路镜并导入自己的节点或 HTTPS 订阅。
+3. 返回主屏幕等待安装完成，打开轻渡并导入自己的节点或 HTTPS 订阅。
 4. 选择节点与路由模式，点击连接并确认系统 VPN 配置授权。
 
 升级时使用同一安装页覆盖安装，避免先卸载导致本地配置丢失。二维码指向固定安装页，发布新版后仍可使用原二维码；每个版本的 IPA 下载直链会变化。**iOS 与 Android 的二维码和安装包分别独立，不能混用。**
 
-GitHub Releases 的 `RouteLens.ipa` 是 iOS 安装包；下载 IPA 本身不会自动安装。`Source code (zip)` 和 `Source code (tar.gz)` 是分发仓库快照，不能安装到手机。
+GitHub Releases 的 `Qingdu-2.0.0.ipa` 是 iOS 安装包；下载 IPA 本身不会自动安装。`Source code (zip)` 和 `Source code (tar.gz)` 是分发仓库快照，不能安装到手机。
 
 ## 系统要求与安装限制
 
@@ -66,7 +72,7 @@ GitHub Releases 的 `RouteLens.ipa` 是 iOS 安装包；下载 IPA 本身不会�
 
 **是否提供免费节点？** 不提供内置免费线路。第三方服务及费用由相应提供方决定，购买由用户自行选择。
 
-**与 sing-box / Clash 官方有关吗？** 路镜是独立应用，使用 sing-box 内核并解析部分 Clash 订阅格式，不代表上述项目官方产品或背书。
+**与 sing-box / Clash 官方有关吗？** 轻渡是独立应用，使用 sing-box 内核并解析部分 Clash 订阅格式，不代表上述项目官方产品或背书。
 
 ## 隐私与反馈
 
