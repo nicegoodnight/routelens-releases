@@ -6,7 +6,7 @@ An independent iPhone and iPad proxy client powered by sing-box Libbox and iOS N
 
 **[Install page](https://nicegoodnight.github.io/routelens-releases/)** · [Latest release](https://github.com/nicegoodnight/routelens-releases/releases/latest) · [中文说明](README.md) · [Android](https://github.com/nicegoodnight/routelens-android-releases)
 
-Version 2.0.0 is a development preview distributed through Apple Ad Hoc signing. **Only registered devices included in the provisioning profile can install it.** A public download does not make installation available to every iPhone. Requires iOS / iPadOS 16.0 or later and your own working proxy nodes or subscription.
+Version 2.0.1 is a development preview distributed through Apple Ad Hoc signing. **Only registered devices included in the provisioning profile can install it.** A public download does not make installation available to every iPhone. Requires iOS / iPadOS 16.0 or later and your own working proxy nodes or subscription.
 
 ## Features
 
@@ -16,7 +16,19 @@ Version 2.0.0 is a development preview distributed through Apple Ad Hoc signing.
 - Global UDP controls and per-node policy, protected local credentials and redacted configuration previews.
 - Import supported subscription dialogs from the integrated service page.
 
-## Update 2.0.0
+## Update 2.0.1
+
+- Settings home and detail pages now use the same line icons as Android 2.0.0.
+- Settings group cards use a solid background so icons stay visible.
+- The app checks for updates after launch. It stays silent when already current, and prompts when a newer build is available.
+- A newer IPA can be downloaded in-app, verified with SHA-256, then installed from the Safari install page.
+- Settings **Check for updates** shows progress and reports up-to-date, available, or failed results.
+- Subscription refresh keeps the current node list on screen, and the refresh icon now spins in place without bobbing.
+- Home connect-button presses use a short opacity animation and cached artwork, reducing tap stutter.
+- The refresh icon uses a slimmer stroke, stays tinted while spinning, and keeps the same size as the idle glyph.
+- Existing bundle identifiers, Keychain and App Group identity are retained for in-place updates from 2.0.0. Avoid uninstalling first.
+
+## Included from 2.0.0
 
 - RouteLens is now **轻渡 / QINGDU**, with a new path logo, app icon, launch screen and brand animation.
 - Refreshed native UIKit screens, purple and gray light/dark themes, tab icons and connection status presentation.
@@ -24,8 +36,6 @@ Version 2.0.0 is a development preview distributed through Apple Ad Hoc signing.
 - Improved service-page appearance, slow-loading feedback, retry and tutorial controls while preserving website sessions and subscription import.
 - Improved VoiceOver, Dynamic Type, compact-screen layout and dark-mode contrast.
 - Existing bundle identifiers, Keychain and App Group identity are retained for in-place updates. Avoid uninstalling first.
-
-Release verification: 195 simulator tests and 20 Ad Hoc release tests passed. Release archive, export, signing and hardening checks passed. No real purchase was performed.
 
 ## Install and update
 

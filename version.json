@@ -1,0 +1,11 @@
+{
+  "versionName": "2.0.1",
+  "versionCode": 5,
+  "notes": "轻渡 QINGDU 2.0.1：设置页补齐图标并改为实色分组背景；启动后自动检查更新，可在应用内下载并校验安装包。节点刷新更稳定，刷新图标更细且旋转时保持原尺寸和主题色，首页点击反馈更顺滑。包名与签名不变，可从 2.0.0 覆盖升级。",
+  "ipa": {
+    "url": "https://nicegoodnight.github.io/routelens-releases/downloads/Qingdu-2.0.1.ipa",
+    "github": "https://github.com/nicegoodnight/routelens-releases/releases/download/v2.0.1/Qingdu-2.0.1.ipa",
+    "sha256": "864ae582bb185d2c60d462c03624291a05d4ef58ebddcc22fd261dc8964a3a99",
+    "size": 25341960
+  }
+}
